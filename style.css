@@ -1,0 +1,106 @@
+:root {
+    --pink: #ffe6f7;
+    --lavender: #e6e6fa;
+    --accent: #e6a5c7;
+    --purple: #b39ddb;
+    --white: #fff;
+    --main-font: 'Quicksand', 'Comic Neue', cursive, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, var(--pink) 0%, var(--lavender) 100%);
+    font-family: var(--main-font);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#mainContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    width: 100vw;
+    min-height: 100vh;
+    justify-content: center;
+}
+
+#cuteGif {
+    width: 160px;
+    margin-bottom: 10px;
+    filter: drop-shadow(0 4px 16px var(--accent));
+    animation: float 2.5s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-18px); }
+}
+
+#btnContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    background: #fff0fa;
+    padding: 40px 24px;
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(220, 160, 230, 0.18), 0 1.5px 8px rgba(255, 182, 193, 0.15);
+    border: 2.5px solid var(--accent);
+    width: 100%;
+    max-width: 350px;
+}
+
+.mainBtn, #btnContainer button {
+    width: 100%;
+    padding: 18px 0;
+    font-size: 1.15rem;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(90deg, #f7b6e6 0%, #d1b3ff 100%);
+    color: #fff;
+    font-family: 'Comic Neue', 'Quicksand', cursive, sans-serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px #f7b6e655;
+    transition: background 0.2s, transform 0.2s;
+    margin-bottom: 0;
+}
+
+.mainBtn:hover, #btnContainer button:hover {
+    background: linear-gradient(90deg, var(--accent) 0%, var(--purple) 100%);
+    transform: scale(1.04);
+}
+
+.mainBtn:active, #btnContainer button:active {
+    background: var(--accent);
+    transform: scale(0.98);
+}
+
+a {
+    width: 100%;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    #mainContent {
+        gap: 18px;
+    }
+    #cuteGif {
+        width: 90px;
+    }
+    #btnContainer {
+        padding: 20px 4vw;
+        border-radius: 14px;
+        max-width: 98vw;
+        gap: 14px;
+    }
+    .mainBtn, #btnContainer button {
+        font-size: 1rem;
+        padding: 14px 0;
+        border-radius: 10px;
+    }
+}

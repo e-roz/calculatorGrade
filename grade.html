@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Compute My Final Grade</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <link rel="stylesheet" href="grade.css">
+    <!-- Cute Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="mainContent">
+        <img src="cinamon.gif" alt="Cute Mascot" id="gradeGif">
+        <div id="gradeContainer">
+            <h2>🌸 Compute My Final Grade</h2>
+            <form id="gradeForm" autocomplete="off" onsubmit="return false;">
+                <div class="section">
+                    <h3>Quizzes & Activities <span class="weight">(20%)</span></h3>
+                    <div id="quiz-activities-container"></div>
+                    <div class="btn-row">
+                        <button type="button" class="addBtn" id="add-quiz-btn">+ Add Quiz/Activity</button>
+                        <button type="button" class="addBtn" id="remove-quiz-btn">− Remove</button>
+                    </div>
+                </div>
+                <div class="section">
+                    <h3>Activities/Performance Task <span class="weight">(30%)</span></h3>
+                    <div id="performance-container"></div>
+                    <div class="btn-row">
+                        <button type="button" class="addBtn" id="add-performance-btn">+ Add Activity/Task</button>
+                        <button type="button" class="addBtn" id="remove-performance-btn">− Remove</button>
+                    </div>
+                </div>
+                <div class="section">
+                    <h3>Examination <span class="weight">(50%)</span></h3>
+                    <div class="exam-row">
+                        <label for="exam-score">Exam Score</label>
+                        <input type="number" id="exam-score" min="0" max="70" placeholder="">
+                        <span class="exam-max">/ 70</span>
+                    </div>
+                </div>
+                <button type="button" id="calculate-grade-btn" class="mainBtn">Compute Final Grade</button>
+            </form>
+            <div id="grade-result-area"></div>
+            <div id="message-box" class="hidden"></div>
+            <button id="backHome" class="mainBtn" onclick="window.location.href='index.html'">← Back Home</button>
+        </div>
+    </div>
+    <script src="grade.js"></script>
+</body>
+</html>

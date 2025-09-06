@@ -1,0 +1,159 @@
+#gwaContainer {
+    background: #fff0fa;
+    border: 2.5px solid #e6a5c7;
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(220, 160, 230, 0.18), 0 1.5px 8px rgba(255, 182, 193, 0.15);
+    padding: 36px 28px 32px 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    min-width: 320px;
+    max-width: 420px;
+    width: 100%;
+}
+
+#gwaContainer h2 {
+    font-family: 'Comic Neue', cursive, sans-serif;
+    color: #e6a5c7;
+    margin-bottom: 0;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+#gwaInputs {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+.gwa-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.gwa-row select, .gwa-row input[type="number"] {
+    padding: 13px 10px;
+    border-radius: 8px;
+    border: 1.5px solid #e6a5c7;
+    font-size: 1.08rem;
+    font-family: 'Quicksand', sans-serif;
+    background: #fffafd;
+    color: #e6a5c7;
+    outline: none;
+    transition: border 0.2s;
+    width: 100px;
+}
+
+.gwa-row select:focus, .gwa-row input[type="number"]:focus {
+    border: 2px solid #b39ddb;
+}
+
+.gwa-row button {
+    background: #f7b6e6;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    font-family: 'Comic Neue', 'Quicksand', cursive, sans-serif;
+}
+
+.gwa-row button:hover {
+    background: #e6a5c7;
+    transform: scale(1.08);
+}
+
+#addRowBtn {
+    margin-top: 8px;
+    background: linear-gradient(90deg, #f7b6e6 0%, #d1b3ff 100%);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 0;
+    font-family: 'Comic Neue', 'Quicksand', cursive, sans-serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px #f7b6e655;
+    transition: background 0.2s, transform 0.2s;
+    width: 100%;
+    font-size: 1.08rem;
+}
+
+#addRowBtn:hover {
+    background: linear-gradient(90deg, #e6a5c7 0%, #b39ddb 100%);
+    transform: scale(1.04);
+}
+
+#gwaResult {
+    margin-top: 10px;
+    font-family: 'Comic Neue', cursive, sans-serif;
+    color: #e573b7;
+    font-size: 1.1rem;
+    text-align: center;
+    min-height: 32px;
+    word-break: break-word;
+}
+
+#gwaGif {
+    width: 120px;
+    margin-bottom: 10px;
+    filter: drop-shadow(0 4px 16px #e6a5c7);
+    animation: float 2.5s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-14px); }
+}
+
+#backHome {
+    margin-top: 18px;
+    padding: 14px 0;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(90deg, #f7b6e6 0%, #d1b3ff 100%);
+    color: #fff;
+    font-family: 'Comic Neue', 'Quicksand', cursive, sans-serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px #f7b6e655;
+    transition: background 0.2s, transform 0.2s;
+    width: 100%;
+    font-size: 1.08rem;
+}
+
+#backHome:hover {
+    background: linear-gradient(90deg, #e6a5c7 0%, #b39ddb 100%);
+    transform: scale(1.04);
+}
+
+@media (max-width: 600px) {
+    #gwaContainer {
+        padding: 18px 4vw 18px 4vw;
+        max-width: 98vw;
+        min-width: unset;
+        border-radius: 14px;
+    }
+    #gwaGif {
+        width: 80px;
+    }
+    .gwa-row select, .gwa-row input[type="number"] {
+        width: 70px;
+        padding: 10px 6px;
+        font-size: 0.98rem;
+    }
+    #addRowBtn, #backHome {
+        font-size: 1rem;
+        padding: 12px 0;
+        border-radius: 8px;
+    }
+}

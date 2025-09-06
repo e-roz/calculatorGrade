@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Compute My GWA</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gwa.css">
+    <!-- Cute Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="mainContent">
+        <img src="gwa.gif" alt="Cute Mascot" id="gwaGif">
+        <div id="gwaContainer">
+            <h2>🌸 Compute My GWA</h2>
+            <form id="gwaForm" autocomplete="off" onsubmit="return false;">
+                <div id="gwaInputs"></div>
+                <button type="button" id="addRowBtn" class="mainBtn">+ Add Subject</button>
+            </form>
+            <div id="gwaResult"></div>
+            <button id="backHome" class="mainBtn" onclick="window.location.href='index.html'">← Back Home</button>
+        </div>
+    </div>
+    <script src="gwa.js"></script>
+</body>
+</html>

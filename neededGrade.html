@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculate Needed Grade</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="neededGrade.css">
+    <!-- Cute Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="mainContent">
+        <img src="happy.gif" alt="Cute Mascot" id="cuteGif">
+        <div id="neededGradeContainer">
+            <h2>🎯 Needed Grade Calculator</h2>
+            <div class="term-row">
+                <label for="targetGradeInput">Target Grade</label>
+                <input type="number" id="targetGradeInput" min="0" max="100" placeholder="e.g. 90">
+                <span class="percent-sign">%</span>
+            </div>
+            <div class="term-row">
+                <label for="prelimInput">Prelim<br><span class="term-weight">20%</span></label>
+                <input type="number" id="prelimInput" min="0" max="100">
+                <span class="percent-sign">%</span>
+            </div>
+            <div class="term-row">
+                <label for="midtermInput">Midterm<br><span class="term-weight">20%</span></label>
+                <input type="number" id="midtermInput" min="0" max="100">
+                <span class="percent-sign">%</span>
+            </div>
+            <div class="term-row">
+                <label for="prefinalsInput">Prefinals<br><span class="term-weight">20%</span></label>
+                <input type="number" id="prefinalsInput" min="0" max="100">
+                <span class="percent-sign">%</span>
+            </div>
+            <div class="term-row">
+                <label for="finalsInput">Finals<br><span class="term-weight">40%</span></label>
+                <input type="number" id="finalsInput" min="0" max="100">
+                <span class="percent-sign">%</span>
+            </div>
+            <div id="resultNeeded"></div>
+            <button id="backHome" class="mainBtn" onclick="window.location.href='index.html'">← Back Home</button>
+        </div>
+    </div>
+    <script src="neededGrade.js"></script>
+</body>
+</html>
